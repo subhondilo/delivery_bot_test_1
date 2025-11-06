@@ -5,7 +5,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 import json
 
-from api_token import ADMIN_ID
+from config import ADMIN_ID
 
 user_router = Router()
 MENU_FILE = "menu.json"
@@ -13,7 +13,7 @@ MENU_FILE = "menu.json"
 def load_menu():
     try:
         with open(MENU_FILE, "r") as f:
-            return json.load(f)
+            return json.load(f) 
     except TypeError:
         return[] 
     
