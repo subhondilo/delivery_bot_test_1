@@ -2,7 +2,7 @@ from aiogram import Router, F
 from aiogram.types import Message
 from aiogram.filters import Command
 import json
-from api_token import ADMIN_ID
+from config import ADMIN_ID
 
 admin_router = Router()
 

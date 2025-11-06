@@ -5,7 +5,7 @@ from aiogram.types import Message
 
 from admin import admin_router
 from user import user_router
-from api_token import TOKEN
+from config import TOKEN
 
 async def main():
     bot = Bot(token = TOKEN)
